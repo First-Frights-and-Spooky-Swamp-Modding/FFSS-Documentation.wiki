@@ -16,13 +16,15 @@ This folder contains sound effects and music.
 ### El Muncho
 
 ``CSOd1868``
+
 Shaggy and Scooby run away after throwing explosive (Jail Break Cutscene)
-``Bo1ed0ea.raw``
 * 1: Running and thud (Left)
 * 2: Running and thud (Right)
 * 3: Shaggy and Scooby panicking (Left)
 * 4: Shaggy and Scooby panicking (Right)
 * 5: Laugh track
+
+``Bo1ed0ea.raw``
 
 Final Boss starting cutscene w/ El Scaryachi (Final boss phase 1 end)
 * 1: Wind, El Scaryachi clothing sound (Left)
