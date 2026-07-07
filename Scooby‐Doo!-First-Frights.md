@@ -13,6 +13,7 @@ Things currently reverse engineered:
 ## Game Files
 ### ``setup.ini``
 This file contains basic startup information and languages. It is used by the game's setup.exe.
+
 While there are only 3 supported languages: English (United States), Czech and Polish. This file contains 35 total languages.
 
 The other 32 languages appear unused and are very likely leftover.
