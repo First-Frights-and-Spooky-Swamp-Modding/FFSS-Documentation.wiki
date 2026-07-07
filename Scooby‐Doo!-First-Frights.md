@@ -18,5 +18,8 @@ While there are only 3 supported languages: English (United States), Czech and P
 
 The other 32 languages appear unused and are very likely leftover.
 
+### ``pc\sound``
+This folder contains all the sounds the game uses.
+
 ## Misc Information
 - First Frights is built using Torus Games' in-house engine.
