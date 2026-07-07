@@ -15,7 +15,7 @@ This folder contains sound effects and music.
 
 ### El Muncho
 
-``CSOd1868``
+``CSOd1868.raw``
 
 Shaggy and Scooby run away after throwing explosive (Jail Break Cutscene)
 * 1: Running and thud (Left)
