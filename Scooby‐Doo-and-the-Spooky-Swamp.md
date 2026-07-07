@@ -2,13 +2,48 @@
 Save editor and repairer for First Frights and Spooky Swamp: 
 [Link](https://github.com/DoomBoom9/Scooby-Save-Editor)
 
-## Game Files
-### ``setup.ini``
+# Game Files
+## ``setup.ini``
 This file contains basic startup information and languages. It is used by the game's setup.exe.
 
 While there are only 4 supported languages: English (United States), Hungarian, Czech and Polish. This file contains 35 total languages.
 
 The other 31 languages appear unused and are very likely leftover.
+
+## ``pc\sound``
+This folder contains sound effects and music.
+
+### El Muncho
+#### Bo1ed0ea
+Final Boss starting cutscene w/ El Scaryachi (Final boss phase 1 end)
+* 1: Wind, El Scaryachi clothing sound (Left)
+* 2: Wind, El Scaryachi clothing sound (Right)
+* 3: El Scaryachi Laugh (Left)
+* 4: El Scaryachi Laugh (Right)
+* 5: El Muncho Music + surprise we fight sound (Left)
+* 6: Tone shift ver for effect (Right)
+
+#### Bo906dca
+El Bandito yells and throws instrument at El Scaryachi (Final boss phase 1 end)
+* 1: Creaking Piano and throw (Left)
+* 2: Creaking Piano and throw (Right)
+* 3: El Bandito yell and grunt (Left)
+* 4: El Bandito yell and grunt (Right)
+
+### Howling Peaks
+#### BO6467a7
+After final bean can, Yeti yells and is hit with boulder (Final boss phase 3 end)
+* 1: Boulder does final hit (Left)
+* 2: Boulder does final hit (Right)
+* 3: Yeti angry growl (Left)
+* 4: Yeti angry growl (Right)
+
+#### BOd0f771
+Yeti appears yells, sniffs, and growls at Shaggy and Scooby (Final boss phase 2 start)
+* 1: Yeti thumps as he climbs and sniffs (Left)
+* 2: Yeti thumps as he climbs and sniffs (Right)
+* 3: Yeti's yell and growl (Left)
+* 4: Yeti's yell and growl (Right)
 
 ## Misc Information
 - Spooky Swamp is built using Torus Games' in-house engine.
