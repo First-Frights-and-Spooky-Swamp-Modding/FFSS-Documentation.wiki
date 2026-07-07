@@ -1,4 +1,4 @@
-## Save Editor
+# Save Editor
 Save editor and repairer for First Frights and Spooky Swamp: 
 [Link](https://github.com/DoomBoom9/Scooby-Save-Editor)
 
