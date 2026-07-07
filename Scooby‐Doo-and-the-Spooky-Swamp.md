@@ -32,14 +32,22 @@ El Bandito yells and throws instrument at El Scaryachi (Final boss phase 1 end)
 * 3: El Bandito yell and grunt (Left)
 * 4: El Bandito yell and grunt (Right)
 
-### Howling Peaks
-``BO6467a7.raw``
+``Bof0ecdb.raw``
 
-After final bean can, Yeti yells and is hit with boulder (Final boss phase 3 end)
-* 1: Boulder does final hit (Left)
-* 2: Boulder does final hit (Right)
-* 3: Yeti angry growl (Left)
-* 4: Yeti angry growl (Right)
+El Scaryachi yells in pain then kicks over flowers and yells again (Final boss phase 2 start)
+* 1: Wind and kicking over flowers (Left)
+* 2: Wind and kicking over flowers (Right)
+* 3: Both El Scaryachi yells (Left)
+* 4: Both El Scaryachi yells (Right)
+
+### Howling Peaks
+``BOeb85b4.raw``
+
+Moose leader climbs up does unhinged growls, jumps down, then growls some more (Final boss phase 1 start)
+* 1: Climbing and jumping down onto the snow thuds (Left)
+* 2: Climbing and jumping down onto the snow thuds (Right)
+* 3: Unhinged growling before and after jump down (Left)
+* 4: Unhinged growling before and after jump down (Right)
 
 ``BOd0f771.raw``
 
@@ -48,6 +56,21 @@ Yeti appears yells, sniffs, and growls at Shaggy and Scooby (Final boss phase 2 
 * 2: Yeti thumps as he climbs and sniffs (Right)
 * 3: Yeti's yell and growl (Left)
 * 4: Yeti's yell and growl (Right)
+
+``Bof0ecdb.raw``
+Yeti gets up while growling and yells (Final boss phase 3 start) 
+* 1: Yeti movement (Left)
+* 2: Yeti movement (Right)
+* 3: Yeti growls (Left)
+* 4: Yeti growls (Right)
+
+``BO6467a7.raw``
+
+After final bean can, Yeti yells and is hit with boulder (Final boss phase 3 end)
+* 1: Boulder does final hit (Left)
+* 2: Boulder does final hit (Right)
+* 3: Yeti angry growl (Left)
+* 4: Yeti angry growl (Right)
 
 ## Misc Information
 - Spooky Swamp is built using Torus Games' in-house engine.
