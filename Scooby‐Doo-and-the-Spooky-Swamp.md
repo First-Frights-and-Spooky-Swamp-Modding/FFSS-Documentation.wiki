@@ -14,7 +14,8 @@ The other 31 languages appear unused and are very likely leftover.
 This folder contains sound effects and music.
 
 ### El Muncho
-#### Bo1ed0ea
+``Bo1ed0ea.raw``
+
 Final Boss starting cutscene w/ El Scaryachi (Final boss phase 1 end)
 * 1: Wind, El Scaryachi clothing sound (Left)
 * 2: Wind, El Scaryachi clothing sound (Right)
@@ -23,7 +24,8 @@ Final Boss starting cutscene w/ El Scaryachi (Final boss phase 1 end)
 * 5: El Muncho Music + surprise we fight sound (Left)
 * 6: Tone shift ver for effect (Right)
 
-#### Bo906dca
+``Bo906dca.raw``
+
 El Bandito yells and throws instrument at El Scaryachi (Final boss phase 1 end)
 * 1: Creaking Piano and throw (Left)
 * 2: Creaking Piano and throw (Right)
@@ -31,14 +33,16 @@ El Bandito yells and throws instrument at El Scaryachi (Final boss phase 1 end)
 * 4: El Bandito yell and grunt (Right)
 
 ### Howling Peaks
-#### BO6467a7
+``BO6467a7.raw``
+
 After final bean can, Yeti yells and is hit with boulder (Final boss phase 3 end)
 * 1: Boulder does final hit (Left)
 * 2: Boulder does final hit (Right)
 * 3: Yeti angry growl (Left)
 * 4: Yeti angry growl (Right)
 
-#### BOd0f771
+``BOd0f771.raw``
+
 Yeti appears yells, sniffs, and growls at Shaggy and Scooby (Final boss phase 2 start)
 * 1: Yeti thumps as he climbs and sniffs (Left)
 * 2: Yeti thumps as he climbs and sniffs (Right)
